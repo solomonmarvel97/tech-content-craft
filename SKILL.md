@@ -38,7 +38,7 @@ Run these in order. Skip a step only on purpose. A filled-in example of the whol
 | 5. Modules | Produce only the modules the brief switched on | `references/modules.md` |
 | 6. Edit | Cut about 20 percent, read aloud, remove AI tells | `references/writing-craft.md`, `references/ai-tells.md` |
 | 7. Adapt | One version per platform | `references/platforms.md` |
-| 8. QA (gate) | Run `python3 scripts/lint_draft.py draft.txt --platform <name>` and the checklist. Fix every FIX line and every unchecked item, then re-run. Do not hand over the final copy until both pass | `references/qa-checklist.md` |
+| 8. QA (gate) | Run `python3 scripts/lint_draft.py draft.txt --platform <name>` and the checklist. Fix every FIX line (secrets, unresolved proof markers, length limits) and every unchecked checklist item. HINT lines are advice: act on one only if it makes the post better for the reader, and never swap in synonyms just to silence it. Voice and specificity beat a clean lint | `references/qa-checklist.md` |
 | 9. Publish and distribute | First comment, seeding plan, reply window | `references/strategy.md` (distribution) |
 | 10. Measure | 24-hour and 7-day review, one lesson | `references/measurement.md`, `assets/results.template.md` |
 

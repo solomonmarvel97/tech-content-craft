@@ -1,6 +1,6 @@
 # AI tells to remove
 
-Drafts that read as machine-made lose trust fast with technical readers. Remove these in the editing pass. `scripts/lint_draft.py` flags the phrase-level ones.
+Drafts that read as machine-made lose trust fast with technical readers. Remove these in the editing pass. `scripts/lint_draft.py` hints at the phrase-level ones. Treat them as prompts to look, not rules: the fix is a real detail, never a synonym.
 
 ## Phrases and words
 - in today's fast-paced world / in the ever-evolving landscape / in the digital age

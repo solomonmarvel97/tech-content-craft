@@ -34,7 +34,7 @@
 - **Terminal output:** paste text, not screenshots, when length allows. Screenshots only when the visual layout matters.
 
 ## Reading level
-Aim for a reader in grade 6 to 8 vocabulary even for expert readers. Experts read faster when words are plain. Use `scripts/lint_draft.py` to check.
+Aim for a reader in grade 6 to 8 vocabulary even for expert readers. Experts read faster when words are plain. `scripts/lint_draft.py` gives a rough reading-grade hint; trust your ear over the number.
 
 ## Voice
 Match the user's voice profile for rhythm, vocabulary and humour. Never copy sentences from their samples; match the rhythm and word choice.
