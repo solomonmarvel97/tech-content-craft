@@ -1,0 +1,17 @@
+{
+  "note": "Authored, not yet run. Aim for 10+ of each and run against the live description before relying on it.",
+  "queries": [
+    {"query": "help me turn the payments bug I fixed last week into a LinkedIn post my engineering peers will actually read", "should_trigger": true},
+    {"query": "I need a thread for X explaining why we moved off microservices, here are my notes", "should_trigger": true},
+    {"query": "plan a month of content for my dev tools startup, I can post three times a week", "should_trigger": true},
+    {"query": "my last five posts got no engagement, can you tell me why and rewrite the hook", "should_trigger": true},
+    {"query": "write a Show HN title and first comment for my open source CLI", "should_trigger": true},
+    {"query": "turn this blog post into a carousel and a 45 second reel script in my voice", "should_trigger": true},
+    {"query": "write Google Ads copy for our B2B analytics product", "should_trigger": false},
+    {"query": "draft a press release for our Series A announcement", "should_trigger": false},
+    {"query": "write API documentation for the /payments endpoint", "should_trigger": false},
+    {"query": "fix the failing test in my content scheduler service", "should_trigger": false},
+    {"query": "optimise this landing page headline for SEO keywords", "should_trigger": false},
+    {"query": "summarise this article about the LinkedIn algorithm", "should_trigger": false}
+  ]
+}
